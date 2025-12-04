@@ -15,7 +15,7 @@ An interactive web application that generates dynamic quiz questions on any topi
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/maaz1604/Ai-Quiz.git
 cd ai-quiz
 ```
 
